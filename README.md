@@ -12,3 +12,9 @@ Zero-fluff creator & remote income systems with **$2.90 7-Day Full VIP Trials** 
 - 🧮 [US TikTok Shop & Faceless RPM Calculator](https://jr-fernando.github.io/viral-ai-tiktok-hub/en.html)
 - 🎬 [Google Veo 3.1 Fixed Character DNA JSON Builder](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-prompts-veo3.html)
 - 💼 [Free ATS Resume Checker & Async Pay Estimator](https://jr-fernando.github.io/viral-ai-tiktok-hub/testador-curriculo-ats-remoto.html)
+
+## 📚 2026 Fast-Start Blueprints (`$2.90` 7-Day Trials)
+- 🛍️ [US TikTok Shop Hands-Only 22s Desk Demo & Free Samples Guide](https://jr-fernando.github.io/viral-ai-tiktok-hub/us-tiktok-shop-hands-only-22s-free-samples-script.html)
+- 🎬 [Google Veo 3.1 Consistent Character JSON Prompt Template](https://jr-fernando.github.io/viral-ai-tiktok-hub/google-veo-3-consistent-character-json-prompt-template.html)
+- 💼 [Verified US & EU Async Remote Jobs & AI Rater Gigs](https://jr-fernando.github.io/viral-ai-tiktok-hub/verified-us-eu-async-remote-jobs-ai-rater-gigs.html)
+- 📣 [Self-Serve 24/7 Telegram Ad Network ($2.90 Express Test Blast)](https://jr-fernando.github.io/viral-ai-tiktok-hub/self-serve-telegram-ad-network-promo-blast.html)
