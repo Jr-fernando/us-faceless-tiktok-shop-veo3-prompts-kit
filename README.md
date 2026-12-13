@@ -18,3 +18,10 @@ Zero-fluff creator & remote income systems with **$2.90 7-Day Full VIP Trials** 
 - 🎬 [Google Veo 3.1 Consistent Character JSON Prompt Template](https://jr-fernando.github.io/viral-ai-tiktok-hub/google-veo-3-consistent-character-json-prompt-template.html)
 - 💼 [Verified US & EU Async Remote Jobs & AI Rater Gigs](https://jr-fernando.github.io/viral-ai-tiktok-hub/verified-us-eu-async-remote-jobs-ai-rater-gigs.html)
 - 📣 [Self-Serve 24/7 Telegram Ad Network ($2.90 Express Test Blast)](https://jr-fernando.github.io/viral-ai-tiktok-hub/self-serve-telegram-ad-network-promo-blast.html)
+
+---
+
+## 🚀 Novas Ferramentas Grátis & Destaques do Ecossistema (19 Bots • Zero Login)
+- 🍊 **[Gerador Grátis de Roteiro & Prompt 3D de Frutas Falantes / Historinhas Virais](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-historinhas-3d-frutas-ia.html)** • Bot: [@AnimaHistoriasTVBot](https://t.me/AnimaHistoriasTVBot?start=gh_cross) *(cenas ilustrativas; consulte opções no bot)*
+- 📡 **[Simulador B2B de Alcance, Break-Even & Copy 4 Linhas (Rede 143+ Comunidades Telegram)](https://jr-fernando.github.io/viral-ai-tiktok-hub/simulador-alcance-rede-divulgacao-telegram.html)** • Bots: [@MegaRedeAnunciosBot](https://t.me/MegaRedeAnunciosBot?start=gh_cross) • [@DivulgaTurboBRBot](https://t.me/DivulgaTurboBRBot?start=gh_cross) • [@PromoBlastAdsBot](https://t.me/PromoBlastAdsBot?start=gh_cross)
+- 🤖 **[Catálogo Completo Filtrável dos 19 Bots Automatizados 24h](https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/)**
